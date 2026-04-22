@@ -1,0 +1,15 @@
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\bin\Debug\net10.0\LabrintoModelo2026.exe
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\bin\Debug\net10.0\LabrintoModelo2026.deps.json
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\bin\Debug\net10.0\LabrintoModelo2026.runtimeconfig.json
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\bin\Debug\net10.0\LabrintoModelo2026.dll
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\bin\Debug\net10.0\LabrintoModelo2026.pdb
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\obj\Debug\net10.0\LabrintoModelo2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\obj\Debug\net10.0\LabrintoModelo2026.AssemblyInfoInputs.cache
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\obj\Debug\net10.0\LabrintoModelo2026.AssemblyInfo.cs
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\obj\Debug\net10.0\LabrintoModelo2026.csproj.CoreCompileInputs.cache
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\obj\Debug\net10.0\LabrintoModelo2026.sourcelink.json
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\obj\Debug\net10.0\LabrintoModelo2026.dll
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\obj\Debug\net10.0\refint\LabrintoModelo2026.dll
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\obj\Debug\net10.0\LabrintoModelo2026.pdb
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\obj\Debug\net10.0\LabrintoModelo2026.genruntimeconfig.cache
+C:\Users\tiago\OneDrive\Documentos\IF\Estrutura de Dados\Labirinto26\obj\Debug\net10.0\ref\LabrintoModelo2026.dll
